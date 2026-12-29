@@ -166,6 +166,12 @@ const Typography = (props) => {
   float: left;
 }
 
+@media screen and (prefers-color-scheme: dark) {
+  .typography-cv, .typography-cv img { border-color: #444; }
+  .typography-cv :is(h2, h3) { color: #bbb; }
+  .typography-cv a, .typography-cv a:hover { color: color-mix(in srgb, ${color}, white 60%); }
+}
+
 /* ensure lightgrays become printable */
 
 @media print {

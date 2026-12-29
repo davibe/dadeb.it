@@ -31,6 +31,11 @@ const A4 = ({children}) => (
         }
       }
 
+      @media screen and (prefers-color-scheme: dark) {
+        :global(body) { background: #111; color: #eee; }
+        .page { background: #202020; border-color: #444; }
+      }
+
       @media print {
         .page {}
         .margins {
