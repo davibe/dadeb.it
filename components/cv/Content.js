@@ -30,7 +30,7 @@ dade@dadeb.it
 About Me
 --------
 
-13 years of experience in the industry.
+17 years of experience in the industry.
 Reliable and tireless problem solver, constant innovator and tech enthusiast. I
 am motivated by Results more than anything else, not attached to a specific role
 and able to span across multiple disciplines and levels of detail when needed.
@@ -47,8 +47,8 @@ Current activities
 Focused on the WebRTC side of the Lookback products working on media formats,
 networking, security, and performances.
 Implemented a globally distributed low-latency SFU system supporting peer
-banwidth estimation, simulcast, recording as well as tailored user
-experiences and workflow based it.
+bandwidth estimation, simulcast, recording as well as tailored user
+experiences and workflow based on it.
 
 *Rust, Sans-IO, str0m, Typescript, WebRTC, AWS, CI*
 
@@ -70,7 +70,7 @@ I created a Raycast Plugin for controlling Multipass VMs.
 
 In the past I co-developed and maintained YakYak, a Google Talk chat client for desktop
 platform which became quite popular at some point. 
-However today this slowly maintained by the community.
+However today this is slowly maintained by the community.
 
 
 Past experience
@@ -87,7 +87,7 @@ Past experience
 Complete rewrite of the Diva Player SDK for Android, iOS and HTML5. An
 advanced player for sport events used by clients to implement large-scale
 mobile applications (UEFA, CBC, NFL, ...). Huge feature set including support
-for Google anlytics, Conviva media analytics, Akamai media analytics and
+for Google Analytics, Conviva media analytics, Akamai media analytics and
 content protection, Chromecast, Airplay, DRM, Entitlement, Heartbeat, 360
 videos, synchronized data views and overlays, Alerts, Video switch,
 Playlists, multi-angle. Managed developments as well as releases and support
@@ -111,8 +111,8 @@ Built cloud based backend, iOS and Android apps, from requirements to delivery.
 Mixed scrum + kanban agile methods.  
 1M products, 35k users, ~100k reviews. The startup is now closed.
 
-*Amazon AWS + ECS, CoffeeScript, Java ES6, Next.js, React, Redux, Swift, SnapKit, 
-Java, Docker, Jenkins, Branch.io, Tune, GAnalitics*
+*Amazon AWS + ECS, CoffeeScript, JavaScript ES6, Next.js, React, Redux, Swift, SnapKit,
+Java, Docker, Jenkins, Branch.io, Tune, GAnalytics*
 
 
 #### Software Engineer, full-stack   *Jan 2014 - Dec 2015*
@@ -147,10 +147,10 @@ Client/server multimedia content delivery applications for internet connected
 devices (Desktop/Web, Mobile, SmartTVs). 
 Asset encryption, protected transport, access control and stats aggregation.  
 DASH (protocol) streaming server development.  
-Partecipation to development of several European / Chinese projects. 
+Participation in development of several European / Chinese projects.
 Worked on new MPEG standards from proposal to final drafts.  
 
-*C, C++, Objective-C, Javascript, Node.js, express.js, Backbone.js, GSreamer,
+*C, C++, Objective-C, Javascript, Node.js, express.js, Backbone.js, GStreamer,
 NPAPI, Redis, Amazon AWS, Wowza, Samsung SmartTVs, Android, iOS*
 
 #### Software Engineer, Mobile   *Jan 2013 - Dec 2014*
@@ -160,7 +160,7 @@ NPAPI, Redis, Amazon AWS, Wowza, Samsung SmartTVs, Android, iOS*
 
 [WimLabs](http://www.wimlabs.com) - Corso Castelfidardo 30/A 10129 Torino (TO)
 
-*CEDEO Spin-off*. iOS native universal aplication development for iOS 6.0+. Also developed the
+*CEDEO Spin-off*. iOS native universal application development for iOS 6.0+. Also developed the
 application backend and web counterpart.
 
 *ObjC, Grails, Groovy, PostgreSQL, GORM*
@@ -170,10 +170,10 @@ application backend and web counterpart.
 
 [SmartRM](http://www.smartrm.com) - Corso Castelfidardo 17, 10129 Torino (TO)
 
-*CEDEO Spin-off*. Worked on a NPAPI cross-browser and cross-platform plugin to playback for DRM
-protected multimedia playback
+*CEDEO Spin-off*. Worked on a NPAPI cross-browser and cross-platform plugin for DRM-protected
+multimedia playback
 
-*C, C++, Javascript, GSreamer, XULRunner, XPCom, NPAPI*
+*C, C++, Javascript, GStreamer, XULRunner, XPCom, NPAPI*
 
 
 Spot Activities
@@ -186,8 +186,8 @@ Spot Activities
 
 Developed an end-to-end recording camera solution for capturing matches played
 by clubs across Italy. 
-The cameras is based on Raspberry hardware and can be controlled through a
-backoffice as well as an iOS/Android App which is used directly by players at
+The cameras are based on Raspberry hardware and can be controlled through a
+back office as well as an iOS/Android App which is used directly by players at
 the club.
 
 *Rust, Node.js, React, Raspberry PI*
@@ -222,7 +222,7 @@ Organization and teaching activities for the "advanced iOS development" course.
 
 [DocFlow Spa](http://www.docflow.it) - Strada 4 Palazzo Q8, 20089 Rozzano, Milano
 
-Mobile application development, maintainment and porting from iOS to Android
+Mobile application development, maintenance and porting from iOS to Android
 
 *Javascript, Titanium Appcelerator*
 
@@ -246,8 +246,8 @@ Appcelerator*
 
 [Deltatre](http://www.deltatre.it) - Via Francesco Millio 41, 10141 Torino
 
-Developed a clouded load-testing platform capable of simulating milions of
-users across the globe targeting a webservice and collecting performance
+Developed a clouded load-testing platform capable of simulating millions of
+users across the globe targeting a web service and collecting performance
 metrics
 
 *Node.js, Javascript, Amazon AWS, OpenTSDB*
@@ -260,7 +260,7 @@ metrics
 
 [Bitorchestra](http://www.bitorchestra.com) - Via Treviso 12, Torino
 
-Analysis and development for a large enterprise crossplatform application
+Analysis and development for a large enterprise cross-platform application
 targeting iOS and Android tablets and phones
 
 *C, Java, ObjC, Javascript, Python, CoffeeScript, Phonegap/Cordova*
