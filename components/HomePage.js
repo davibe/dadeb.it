@@ -38,18 +38,29 @@ const HomePage = () => (
     </main>
 
     <style jsx global>{`
+      :root {
+        --paper: #f7f4ed;
+        --ink: 22, 20, 17;
+      }
+      @media screen and (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --paper: #161411;
+          --ink: 247, 244, 237;
+        }
+      }
       html,
       body {
         margin: 0;
         min-height: 100%;
-        background: #f7f4ed;
-        color: #161411;
+        background: var(--paper);
+        color: rgb(var(--ink));
         font-family: Georgia, 'Times New Roman', serif;
       }
       body {
         background:
-          linear-gradient(rgba(22, 20, 17, .035) 1px, transparent 1px),
-          #f7f4ed;
+          linear-gradient(rgba(var(--ink), .035) 1px, transparent 1px),
+          var(--paper);
         background-size: 100% 34px;
       }
       * {
@@ -64,13 +75,13 @@ const HomePage = () => (
         padding: 28px 0 64px;
       }
       a {
-        color: #161411;
-        text-decoration-color: rgba(22, 20, 17, .28);
+        color: rgb(var(--ink));
+        text-decoration-color: rgba(var(--ink), .28);
         text-decoration-thickness: 1px;
         text-underline-offset: 4px;
       }
       a:hover {
-        text-decoration-color: rgba(22, 20, 17, .85);
+        text-decoration-color: rgba(var(--ink), .85);
       }
       .hero {
         min-height: 84vh;
@@ -101,7 +112,7 @@ const HomePage = () => (
       .sublead {
         max-width: 620px;
         margin-top: 18px;
-        color: rgba(22, 20, 17, .74);
+        color: rgba(var(--ink), .74);
         font-size: 21px;
         line-height: 1.42;
       }
@@ -120,7 +131,7 @@ const HomePage = () => (
         content: '/';
         display: inline-block;
         margin: 0 10px;
-        color: rgba(22, 20, 17, .34);
+        color: rgba(var(--ink), .34);
         text-decoration: none;
       }
       .portrait {
@@ -132,12 +143,12 @@ const HomePage = () => (
         aspect-ratio: 1;
         display: grid;
         place-items: center;
-        border: 2px solid #161411;
+        border: 2px solid rgb(var(--ink));
         border-radius: 54% 46% 48% 52% / 47% 57% 43% 53%;
         background:
           radial-gradient(circle at 48% 44%, rgba(255, 255, 255, .94), rgba(255, 255, 255, .2) 62%),
           rgba(255, 255, 255, .42);
-        box-shadow: 14px 18px 0 rgba(22, 20, 17, .08);
+        box-shadow: 14px 18px 0 rgba(var(--ink), .08);
         transform: rotate(-2deg);
       }
       .portraitFrame::before,
@@ -145,13 +156,13 @@ const HomePage = () => (
         content: '';
         position: absolute;
         inset: 10px;
-        border: 1px solid rgba(22, 20, 17, .42);
+        border: 1px solid rgba(var(--ink), .42);
         border-radius: 48% 52% 55% 45% / 54% 44% 56% 46%;
         pointer-events: none;
       }
       .portraitFrame::after {
         inset: 18px;
-        border-color: rgba(22, 20, 17, .18);
+        border-color: rgba(var(--ink), .18);
         transform: rotate(5deg);
       }
       .portrait img {
@@ -159,6 +170,9 @@ const HomePage = () => (
         height: 78%;
         object-fit: contain;
         filter: saturate(.72) contrast(1.05);
+      }
+      @media screen and (prefers-color-scheme: dark) {
+        .portraitFrame { background: #302d28; }
       }
       @media (max-width: 860px) {
         main {
