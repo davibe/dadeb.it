@@ -172,6 +172,9 @@ const HomePage = () => (
         filter: saturate(.72) contrast(1.05);
       }
       @media screen and (prefers-color-scheme: dark) {
+        nav a:not(:hover):not(:focus-visible) {
+          text-decoration-color: rgba(var(--ink), .28);
+        }
         .portraitFrame {
           background: #302d28;
           border-color: rgba(var(--ink), .45);
