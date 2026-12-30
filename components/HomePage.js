@@ -172,7 +172,12 @@ const HomePage = () => (
         filter: saturate(.72) contrast(1.05);
       }
       @media screen and (prefers-color-scheme: dark) {
-        .portraitFrame { background: #302d28; }
+        .portraitFrame {
+          background: #302d28;
+          border-color: rgba(var(--ink), .45);
+          box-shadow: 14px 18px 0 rgba(var(--ink), .04);
+        }
+        .portraitFrame::before, .portraitFrame::after { opacity: .5; }
       }
       @media (max-width: 860px) {
         main {
